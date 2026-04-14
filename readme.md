@@ -1,0 +1,1 @@
+ ## Esse projeto permite a criação de QRCode e de Senhas aleatórias
